@@ -1,0 +1,49 @@
+
+
+
+h1 {
+    color: green;
+}
+
+h2,h3,h4 {
+    color: blueviolet
+}
+
+p {
+    color: gray;
+    padding: 10px;
+    border: 2px solid black;
+    margin: 10px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+img {
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+    border: 2px solid black;
+    margin: 10px;
+    padding: 10px;
+    
+}
+
+.product-list {
+    list-style-type: none;
+    padding: 10px;
+    border: 2px solid black;
+    margin: 10px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+#table {
+    color: red;;
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid black;
+    margin: 10px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 10px;
+}
